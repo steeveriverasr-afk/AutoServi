@@ -1,0 +1,294 @@
+<!DOCTYPE <>
+    <html lang="es">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport"
+            content="width=device-width,
+            initial-scale=1.0">
+            <title>AutoServi | Concensionaria y taller
+             Automotriz</title>
+             <link rel="stylesheet" href="styles.css">
+        </head>
+        <body>
+
+            <header>
+                <nav class="navbar">
+                    <h1>AutoServi</h1>
+
+                    <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contactos">Contactos</a></li>
+                    <li id="menu-administracion"style="display:none;">
+                        <a href="#administracion">Administración</a>
+                        </li>
+                </ul>
+
+                <a href="#solicitud" class="btn">Solicitar mantenimiento</a>
+                <a href="#login" class="btn">Iniciar sesión</a>
+                </nav>
+            </header>
+
+            <main>
+
+                <section id="login" class="seccion">
+                <h2>Iniciar sesión</h2>
+
+                <form id="form-login">
+                <label>Correo electrónico:</label>
+                <input type="email" id="correo-login" required>
+
+                <label>Contraseña:</label>
+                <input type="password" id="clave-login" required>
+
+                <button type="submit" class="btn">Ingresar</button>
+                </form>
+
+                 <p id="mensaje-login"></p>
+                 </section>
+
+                <section id="inicio" class="portada">
+                    <div class="contenido-portada">
+                        <h2>Bienvenido a AutoServi</h2>
+                        <h3>Tu vehículo, nuestra prioridad</h3>
+                        <p>
+                            Encuentra el vehículo ideal para ti 
+                            y recibe atención profecional en 
+                            mantenimiento Automotriz.
+                        </p>
+
+                        <a href="#vehiculos" class="btn">Ver vehiculos</a>
+
+                    </div>
+
+                </section>
+
+                <section id="vehiculos" class="seccion">
+                <h2>Vehículos disponibles</h2>
+
+                <div class="contenedor-vehiculos">
+
+            <article class="vehiculo">
+            <img src="imagenes/toyota.jpg" alt="Toyota Corolla">
+            <h3>Toyota Corolla</h3>
+            <p>Año: 2022</p>
+            <p>Precio: $18.500</p>
+            <button onclick="consultarVehiculo(
+            'Toyota Corolla', 2022, '18.500',
+             'imagenes/toyota.jpg',
+              'Sedán cómodo y económico')">
+            Consultar
+            </button>
+            </article>
+
+                <article class="vehiculo">
+            <img src="imagenes/chevrolet.jpg" alt="Chevrolet Sail">
+            <h3>Chevrolet Sail</h3>
+            <p>Año: 2021</p>
+            <p>Precio: $12.500</p>
+            <button onclick="consultarVehiculo(
+            'Chevrolet Sail', 2021, '12.500',
+            'imagenes/chevrolet.jpg',
+            'Vehículo práctico para la ciudad')">
+            Consultar
+            </button>
+            </article>
+
+            <article class="vehiculo">
+            <img src="imagenes/kia.jpg" alt="Kia Sportage">
+            <h3>Kia Sportage</h3>
+            <p>Año: 2023</p>
+            <p>Precio: $24.000</p>
+            <button onclick="consultarVehiculo(
+            'Kia Sportage', 2023, '24.000',
+            'imagenes/kia.jpg',
+            'SUV moderna y espaciosa')">
+            Consultar
+            </button>
+            </article>
+
+            </div>
+         </section>
+
+            <section id="Nosotros" class="seccion">
+                    <h2>Sobre nosotros</h2>
+                    <p>Somos una empresa dedicada a ofrecer
+                        soluciones automotrices con calidad,
+                        confianza y responsabilidad.
+                    </p>
+                </section>
+
+                <section id="servicios" class="seccion">
+                    <h2>Nuestros servicios</h2>
+
+                    <div class="servicios">
+                        <article class="tarjeta">
+                            <h3>Mantenimiento</h3>
+                            <p>Cuidado preventivo de tu vehículo.</p>
+                        </article>
+
+                        <article class="tarjeta">
+                            <h3>Diagnóstico</h3>
+                            <p>Revisión general del automóvil.</p>
+                        </article>
+                    </div>
+                </section>
+
+                
+                 <section id="solicitud" class="seccion">
+                 <h2>Solicita tu mantenimiento</h2>
+                 <p>Completa tus datos para agendar una atención.</p>
+ 
+                 <form id="formulario-mantenimiento">
+
+                  <label>Nombre completo:</label>
+                   <input type="text" id="nombre" required>
+
+                    <label>Teléfono:</label>
+                   <input type="tel" id="telefono" required>
+
+                  <label>Vehículo:</label>
+                   <select id="vehiculo" required>
+                      <option value="">Selecciona tu vehículo</option>
+                      <option>Toyota Corolla</option>
+                      <option>Chevrolet Sail</option>
+                      <option>Kia Sportage</option>
+                </select>
+
+                <label>Tipo de mantenimiento:</label>
+                <select id="tipo" required>
+                <option value="">Selecciona el servicio</option>
+                <option>Mantenimiento preventivo</option>
+                <option>Cambio de aceite</option>
+                <option>Revisión de frenos</option>
+                <option>Diagnóstico general</option>
+                </select>
+
+                <label>Fecha de atención:</label>
+                 <input type="date" id="fecha" required>
+
+                  <label>Descripción del problema:</label>
+                   <textarea id="descripcion" rows="4"></textarea>
+
+                   <button type="submit">Enviar solicitud</button>
+
+                  </form>
+                  </section>
+
+            </main>
+              
+              <section id="administracion" class="seccion"
+              style="display: none;">
+              <h2>Administración de solicitudes</h2>
+                <p>Control de mantenimientos de nuestros clientes.</p>
+
+                  
+                <div class="panel-resumen">
+
+                <div class="resumen">
+                <h3>Total de solicitudes</h3>
+                <p id="totalSolicitudes">0</p>
+              </div>
+
+               <div class="resumen">
+               <h3>Pendientes</h3>
+               <p id="totalPendientes">0</p>
+                 </div>
+
+               <div class="resumen">
+               <h3>Finalizados</h3>
+                <p id="totalFinalizados">0</p>
+                </div>
+
+                </div>
+
+
+                 <div class="tabla-contenedor">
+                <table>
+                <thead>
+                  <tr>
+                    <th>Cliente</th>
+                    <th>Teléfono</th>
+                    <th>Vehículo</th>
+                    <th>Servicio</th>
+                    <th>Fecha</th>
+                    <th>Estado</th>
+                    <th>Detalle</th>
+                   </tr>
+                    </thead>
+                    <tbody id="tablaSolicitudes">
+                    <tr>
+                    <td colspan="7">No hay solicitudes registradas.</td>
+               </tr>
+               </tbody>
+               </table>
+               </div>
+               </section>
+               <!-- PANEL DEL CLIENTE -->
+               <section id="panel-cliente" class="seccion" style="display:none;">
+
+               <h2>Mis mantenimientos</h2>
+               <p>Consulta el estado de tus solicitudes de mantenimiento.</p>
+
+               <div class="tabla-contenedor">
+               <table>
+               <thead>
+                <tr>
+                    <th>Vehículo</th>
+                    <th>Servicio</th>
+                    <th>Fecha</th>
+                    <th>Estado</th>
+                </tr>
+                </thead>
+
+                <tbody id="tablaCliente">
+                <tr>
+                    <td colspan="4">No tienes solicitudes registradas.</td>
+                 </tr>
+                 </tbody>
+                </table>
+                </div>
+
+                </section>
+  
+            <footer id="contanto">
+                <p>© 2026 AutoServi-Todos los derechos reservados</p>
+            </footer>
+
+            <script src="script.js"></script>
+
+
+            <!-- VENTANA DE INFORMACION DEL VEHICULO -->
+            <div id="modalVehiculo" class="modal">
+            <div class="modal-contenido">
+
+            <span class="cerrar" onclick="cerrarModal()">
+            &times;
+            </span>
+
+          <img id="imagenModal" src="" alt="Vehículo">
+
+          <h2 id="nombreModal"></h2>
+
+          <p id="anioModal"></p>
+
+          <p id="precioModal"></p>
+
+          <p id="descripcionModal"></p>
+
+          <button onclick="cerrarModal()">
+             Cerrar
+          </button>
+
+               </div>
+             </div>
+
+        </body>
+    </html>
+
+
+
+
+
+

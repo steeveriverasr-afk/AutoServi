@@ -1,0 +1,345 @@
+/*CONFIGURACIÓN GENERAL*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color:#1e293b;
+}
+
+/*ENCABEZADO*/
+header{
+    background: #0f172a;
+    padding: 20px 40px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul a:hover{
+    color:#38bdf8;
+}
+
+/* BOTONES*/
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color:white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover{
+    background: #0369a1;
+}
+
+/* SECCIONES*/
+.seccion{
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.seccion h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* SERVICIOS */
+.servicios{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.tarjeta{
+    background: #f1f5f9;
+    padding: 30px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* PIE DE PAGINA*/
+@media (max-width:600px){
+    header{
+        padding: 20px;
+    }
+
+    .navbar{
+        flex-direction: column;
+    }
+
+    .navbar ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .seccion{
+        padding: 40px 20px;
+    }
+}
+
+/* PORTADA PRINCIPAL*/
+.portada {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+
+    background-color: #0f172a;
+
+    color: white;
+}
+
+.contenido-portada {
+    max-width: 700px;
+}
+
+.contenido-portada h2 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.contenido-portada h3 {
+    color: #38bdf8;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contenido-portada p {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+
+.contenedor-vehiculos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px;
+}
+
+.vehiculo {
+    width: 280px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.vehiculo img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.vehiculo button {
+    background: #0284c7;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.vehiculo img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+
+/* VENTANA DE INFORMACION */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-contenido {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 350px;
+    max-width: 90%;
+    text-align: center;
+}
+
+.modal-contenido img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.cerrar {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+    color: red;
+}
+
+
+/* FORMULARIO DE MANTENIMIENTO */
+
+#formulario-mantenimiento {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formulario-mantenimiento label {
+    font-weight: bold;
+    text-align: left;
+}
+
+#formulario-mantenimiento input,
+#formulario-mantenimiento select,
+#formulario-mantenimiento textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+#formulario-mantenimiento button {
+    background: #087fc1;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#formulario-mantenimiento button:hover {
+    background: #005b91;
+}
+
+
+.tabla-contenedor {
+    width: 95%;
+    margin: 25px auto;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #087db5;
+    color: white;
+}
+
+td select {
+    padding: 7px;
+    border-radius: 5px;
+}
+
+
+/* PANEL DE ADMINISTRACION */
+
+.panel-resumen {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px auto;
+    width: 90%;
+    flex-wrap: wrap;
+}
+
+.resumen {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    flex: 1;
+    min-width: 150px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.resumen h3 {
+    color: #087db5;
+    font-size: 17px;
+}
+
+.resumen p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* Diseño del inicio de sesión */
+#login {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#form-login {
+    max-width: 400px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#form-login input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#form-login button {
+    margin-top: 10px;
+}
